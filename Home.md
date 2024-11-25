@@ -1,3 +1,3 @@
 
 # Zápisy
-* [25.11.2024](https://lightcomp.sharepoint.com/:w:/s/Elza/ERniK4XAQVRKlGH0r8oV1JMBbTjkbXFqE36LT1xJ-f6alQ?e=XYXHvn)
+* [25.11.2024](https://lightcomp.sharepoint.com/:w:/s/Elza/ERniK4XAQVRKlGH0r8oV1JMBkQigaWArXRQ842MCuI_PQA?e=aIuksD)
